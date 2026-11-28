@@ -54,7 +54,7 @@ We do not condone piracy. BIOS files and game backups must be legally owned. Whi
 
 ## Xenra website and socials
 
-- **Website:** [dev-ali2008.github.io/xenraOG.io/](https://dev-ali2008.github.io/xenraOG.io/)
+- **Website:** [https://yebot32.github.io/xenraOG.io/](https://yebot32.github.io/xenraOG.io/)
 - **Discord:** [Join Server](https://discord.gg/U5kytJ4dub)
 - **Telegram:** [t.me/xenraOG](https://t.me/xenraOG)
 - **GitHub:** [github.com/dev-Ali2008/xenraOG](https://github.com/dev-Ali2008/xenraOG)
